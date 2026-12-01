@@ -4,6 +4,7 @@ source: "cloudflare-workers-ai"
 ids:
   - "@cf/deepseek-ai/deepseek-v4-flash-0731"
   - "@cf/deepseek-ai/deepseek-v4-pro-0813"
+  - "@cf/deepseek-ai/deepseek-v4.1-flash-1017"
   - "@cf/google/gemma-4-26b-a4b-it"
   - "@cf/ibm-granite/granite-4.0-h-micro"
   - "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
