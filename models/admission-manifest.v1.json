@@ -327,6 +327,9 @@
 			"gemini-3.7-flash",
 			"gemini-3.8-flash",
 			"gemini-4-argon",
+			"gemini-4-carbon",
+			"gemini-4-hydrogen",
+			"gemini-4-neon",
 			"gemini-flash-latest",
 			"gemini-flash-lite-latest",
 			"gemma-4-26b-a4b-it",
@@ -458,6 +461,7 @@
 			"ministral-8b-latest",
 			"mistral-large-2411",
 			"mistral-large-2512",
+			"mistral-large-4",
 			"mistral-large-latest",
 			"mistral-medium-2505",
 			"mistral-medium-2508",
@@ -487,7 +491,8 @@
 			"kimi-k2.6",
 			"kimi-k2.7-code",
 			"kimi-k2.7-code-highspeed",
-			"kimi-k3"
+			"kimi-k3",
+			"kimi-k3.1-pro"
 		],
 		"moonshotai-cn": [
 			"kimi-k2-0711-preview",
@@ -540,6 +545,8 @@
 			"gpt-6-luna",
 			"gpt-6-sol",
 			"gpt-6.1-sol",
+			"gpt-6.2-astra",
+			"gpt-6.2-sol",
 			"gpt-realtime-2.1",
 			"o1",
 			"o1-pro",
