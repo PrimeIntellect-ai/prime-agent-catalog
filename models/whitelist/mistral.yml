@@ -3,6 +3,7 @@
 source: "mistral"
 ids:
   - "codestral-latest"
+  - "deepseek-v4-1-flash-1017"
   - "devstral-2512"
   - "devstral-latest"
   - "devstral-medium-2507"
@@ -35,4 +36,6 @@ ids:
   - "pixtral-large-latest"
   - "voxtral-small-latest"
   - "zai-glm-5-2"
+  - "zai-glm-5-3"
+  - "zai-glm-5-3-flash"
 globs: []
