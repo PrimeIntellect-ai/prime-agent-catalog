@@ -1,0 +1,29 @@
+models:
+- id: k-exaone_v2.5
+  name: K-EXAONE 2.5
+  api: openai-completions
+  provider: exaone
+  baseUrl: https://api.exaone.ai/v1
+  reasoning: true
+  thinkingLevelMap:
+    off: null
+    minimal: null
+    low: low
+    medium: null
+    high: high
+    xhigh: null
+    max: max
+  input:
+  - text
+  cost:
+    input: 0
+    output: 0
+    cacheRead: 0
+    cacheWrite: 0
+  contextWindow: 524288
+  maxTokens: 524288
+  compat:
+    supportsStore: false
+    supportsDeveloperRole: false
+    supportsReasoningEffort: true
+    maxTokensField: max_tokens
