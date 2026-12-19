@@ -11,6 +11,7 @@ ids:
   - "glm-5.2"
   - "glm-5.3"
   - "glm-5.3-flash"
+  - "glm-5.4"
   - "gpt-5.6-luna"
   - "gpt-6-luna"
   - "grok-4.6"

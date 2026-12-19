@@ -76,6 +76,7 @@ ids:
   - "global.openai.gpt-6.2-sol"
   - "global.xai.grok-4.7"
   - "global.zai.glm-5.3"
+  - "global.zai.glm-5.4"
   - "google.gemma-3-27b-it"
   - "google.gemma-3-4b-it"
   - "jp.anthropic.claude-haiku-4-5-20251001-v1:0"
