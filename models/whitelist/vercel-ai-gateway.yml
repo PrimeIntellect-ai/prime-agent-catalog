@@ -269,5 +269,6 @@ ids:
   - "zai/glm-5.3-flash"
   - "zai/glm-5.3-flashx"
   - "zai/glm-5.3-promo-50"
+  - "zai/glm-5.4"
   - "zai/glm-5v-turbo"
 globs: []

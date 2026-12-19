@@ -76,6 +76,7 @@
 			"global.openai.gpt-6.2-sol",
 			"global.xai.grok-4.7",
 			"global.zai.glm-5.3",
+			"global.zai.glm-5.4",
 			"google.gemma-3-27b-it",
 			"google.gemma-3-4b-it",
 			"jp.anthropic.claude-haiku-4-5-20251001-v1:0",
@@ -759,6 +760,7 @@
 			"glm-5.2",
 			"glm-5.3",
 			"glm-5.3-flash",
+			"glm-5.4",
 			"gpt-5.6-luna",
 			"gpt-6-luna",
 			"grok-4.6",
@@ -1109,6 +1111,7 @@
 			"z-ai/glm-5.2:free",
 			"z-ai/glm-5.3",
 			"z-ai/glm-5.3-flash",
+			"z-ai/glm-5.4",
 			"z-ai/glm-5v-turbo"
 		],
 		"vercel-ai-gateway": [
@@ -1379,6 +1382,7 @@
 			"zai/glm-5.3-flash",
 			"zai/glm-5.3-flashx",
 			"zai/glm-5.3-promo-50",
+			"zai/glm-5.4",
 			"zai/glm-5v-turbo"
 		],
 		"xai": [
@@ -1430,7 +1434,8 @@
 			"glm-5.2-highspeed",
 			"glm-5.3",
 			"glm-5.3-flash",
-			"glm-5.3-highspeed"
+			"glm-5.3-highspeed",
+			"glm-5.4"
 		]
 	}
 }

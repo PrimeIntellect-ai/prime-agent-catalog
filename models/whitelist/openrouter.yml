@@ -327,5 +327,6 @@ ids:
   - "z-ai/glm-5.2:free"
   - "z-ai/glm-5.3"
   - "z-ai/glm-5.3-flash"
+  - "z-ai/glm-5.4"
   - "z-ai/glm-5v-turbo"
 globs: []
