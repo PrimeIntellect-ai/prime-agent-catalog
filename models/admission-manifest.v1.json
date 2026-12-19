@@ -304,6 +304,7 @@
 			"@cf/zai-org/glm-5.3-flash"
 		],
 		"deepseek": [
+			"deepseek-flash",
 			"deepseek-v4-flash",
 			"deepseek-v4-pro"
 		],
