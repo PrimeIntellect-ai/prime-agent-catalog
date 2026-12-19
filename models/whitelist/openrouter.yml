@@ -219,6 +219,7 @@ ids:
   - "openai/gpt-6.2-astra-pro"
   - "openai/gpt-6.2-sol"
   - "openai/gpt-6.2-sol-pro"
+  - "openai/gpt-6.3-astra"
   - "openai/gpt-audio"
   - "openai/gpt-audio-mini"
   - "openai/gpt-chat-latest"
