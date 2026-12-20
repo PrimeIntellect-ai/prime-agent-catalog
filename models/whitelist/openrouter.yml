@@ -239,6 +239,8 @@ ids:
   - "poolside/laguna-s-2.1:free"
   - "poolside/laguna-xs-2.1"
   - "poolside/laguna-xs-2.1:free"
+  - "prime-intellect/intellect-4"
+  - "prime-intellect/intellect-4:free"
   - "qwen/qwen-2.5-72b-instruct"
   - "qwen/qwen-2.5-7b-instruct"
   - "qwen/qwen-plus"
