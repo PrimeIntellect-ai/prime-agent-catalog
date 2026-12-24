@@ -1,0 +1,38 @@
+{
+	"server": "magic-hour",
+	"service": "magic-hour",
+	"label": "Magic Hour",
+	"url": "https://mcp.magichour.ai/",
+	"description": "Official Magic Hour MCP server (hosted). Create and edit videos, images, and audio: image-to-video, text-to-video, face swap, lip sync, dubbing, image editing, voice, and music. Authorizes via OAuth on first connection, with no local install. Generation uses credits from your Magic Hour account.",
+	"category": "Creativity",
+	"aliases": [],
+	"publisher": "Magic Hour",
+	"transport": {
+		"type": "http",
+		"url": "https://mcp.magichour.ai/"
+	},
+	"auth": {
+		"strategy": "oauth",
+		"clientRegistration": "dynamic"
+	},
+	"setup": {
+		"status": "ready",
+		"readiness": "oauth-ready"
+	},
+	"verification": {
+		"status": "unverified"
+	},
+	"legacyBuiltin": false,
+	"provenance": [
+		{
+			"source": "prime"
+		}
+	],
+	"homepage": "https://magichour.ai",
+	"docsUrl": "https://docs.magichour.ai/integration/model-context-protocol",
+	"privacyUrl": "https://magichour.ai/privacy-policy",
+	"supportUrl": "https://help.magichour.ai",
+	"oauth": {
+		"kind": "oauth"
+	}
+}
